@@ -1,6 +1,6 @@
 [project]
 name = "knewkarma"
-version = "10.0.2"
+version = "10.0.3"
 description = "Zero-auth toolkit for Reddit-data analysis"
 authors = [{ name = "Ritchie Mwewa", email = "rly0nheart@duck.com" }]
 readme = "README.md"
