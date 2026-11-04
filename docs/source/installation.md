@@ -1,4 +1,4 @@
-# Install
+# Installation
 
 Knew Karma needs Python 3.12 or newer.
 

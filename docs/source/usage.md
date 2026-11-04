@@ -1,5 +1,6 @@
-# Commands
+# Usage
 
+## CLI
 The command names the target first. The action comes next.
 
 Use this form:

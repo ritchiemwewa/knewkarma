@@ -15,12 +15,16 @@ functionalities for exploring and analysing Reddit data.
 Quick Start
 -----------
 
+.. code-block:: bash
+
+  $ pip install knewkarma
+
 .. code-block:: python
    
    from pprint import pprint
    from knewkarma import Reddit
 
-   with Reddit() as client:
+   with Reddit(user_agent="MyRedditApp/1.0) as client:
      user_profile = client.user(username="spez").about()
      pprint(user_profile)   
 
@@ -33,5 +37,5 @@ Quick Start
    :hidden:
 
    installation
-   cli
    api
+   usage
