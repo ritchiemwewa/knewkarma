@@ -20,10 +20,6 @@ with Reddit() as client:
     pprint(user_profile)
 ```
 
-## Read the Docs
+## Documentation
 
-Refer to the [docs](https://knewkarma.readthedocs.io) for installation instructions, CLI, and API usage.
-
-## License
-
-GPL-3.0+ License © [Ritchie Mwewa](https://rly0nheart.com)
+Refer to the [docs](https://knewkarma.ritchiemwewa.com) for installation instructions, CLI, and API usage.
