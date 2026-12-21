@@ -20,13 +20,13 @@ Quick Start
   $ pip install knewkarma
 
 .. code-block:: python
-   
+
    from pprint import pprint
    from knewkarma import Reddit
 
    with Reddit(user_agent="MyRedditApp/1.0) as client:
      user_profile = client.user(username="spez").about()
-     pprint(user_profile)   
+     pprint(user_profile)
 
 .. code-block:: bash
 
@@ -39,3 +39,4 @@ Quick Start
    installation
    api
    usage
+   changelog

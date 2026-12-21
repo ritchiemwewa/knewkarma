@@ -31,7 +31,7 @@ master_doc = "index"
 exclude_patterns: list[str] = []
 
 html_theme = "furo"
-html_title = f"{Project.package} {release}"
+html_logo = "../../assets/knewkarma.png"
 html_show_sourcelink = False
 html_show_sphinx = False
 html_theme_options = {
