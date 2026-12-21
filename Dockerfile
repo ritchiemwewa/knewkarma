@@ -2,7 +2,7 @@
 
 FROM python:slim
 
-LABEL maintainer="Richard Mwewa <https://gravatar.com/rly0nheart>"
+LABEL maintainer="Richard Mwewa <https://gravatar.com/ritchiemwewa>"
 LABEL description="A Reddit data analysis toolkit."
 
 WORKDIR /app
