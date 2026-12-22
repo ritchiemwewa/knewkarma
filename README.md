@@ -15,7 +15,7 @@ knewkarma user spez
 from pprint import pprint
 from knewkarma import Reddit
 
-with Reddit() as client:
+with Reddit(user_agent="MyRedditApp/1.0") as client:
     user_profile = client.user(username="spez").about()
     pprint(user_profile)
 ```
